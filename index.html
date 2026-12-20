@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lil Bro Games</title>
+<meta name="description" content="Lil Bro Games is a small studio making games and Unity tools. First up: a modular fly fishing kit for Unity.">
+<meta property="og:title" content="Lil Bro Games">
+<meta property="og:description" content="A small studio making games and Unity tools. First up: a modular fly fishing kit for Unity.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#12353a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav class="nav">
+    <a class="brand" href="#top" aria-label="Lil Bro Games home">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+        <circle cx="16" cy="16" r="15" fill="currentColor" opacity=".14"/>
+        <path d="M6 19c4-6 10-7 15-3l5-4-1 6 1 6-5-4c-5 4-11 3-15-1z" fill="currentColor"/>
+        <circle cx="11" cy="17.5" r="1.2" fill="var(--deep)"/>
+      </svg>
+      <span>Lil Bro Games</span>
+    </a>
+    <div class="nav-links">
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <div class="hero-inner" id="top">
+    <p class="eyebrow">Independent game studio</p>
+    <h1>Small studio.<br>Big catch.</h1>
+    <p class="lede">We make games and the tools behind them. Our first release is a modular fly fishing kit for Unity.</p>
+    <a class="button" href="#projects">See what we're building</a>
+  </div>
+
+  <svg class="cast" viewBox="0 0 1200 260" preserveAspectRatio="none" aria-hidden="true">
+    <path class="line" d="M-20 40 C 260 -30, 520 30, 700 120 S 1010 210, 1100 176" />
+    <path class="water" d="M0 200 C 150 180, 300 220, 450 200 S 750 180, 900 200 S 1100 220, 1200 196 L1200 260 L0 260 Z"/>
+    <path class="water2" d="M0 222 C 200 204, 350 240, 560 222 S 880 206, 1200 226 L1200 260 L0 260 Z"/>
+    <g class="fly" transform="translate(1100 176)">
+      <circle r="5"/>
+      <path d="M0 0 l-13 -11 M0 0 l-15 -3 M0 0 l-11 7"/>
+    </g>
+    <g class="rings" fill="none">
+      <ellipse cx="1100" cy="200" rx="26" ry="5"/>
+      <ellipse cx="1100" cy="200" rx="50" ry="9"/>
+    </g>
+  </svg>
+</header>
+
+<main>
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+
+    <article class="card">
+      <div class="card-art" aria-hidden="true">
+        <svg viewBox="0 0 200 160">
+          <path d="M22 138 L150 22" class="rod"/>
+          <circle cx="40" cy="122" r="11" class="reel"/>
+          <path d="M150 22 C 176 46, 168 86, 150 112" class="tippet"/>
+          <path d="M112 120c10-13 26-15 38-7l11-9-2 13 2 13-11-9c-12 8-28 6-38-1z" class="fish"/>
+        </svg>
+      </div>
+      <div class="card-body">
+        <p class="tag">Unity tool &middot; In development</p>
+        <!-- PLACEHOLDER: working title and description. Swap in the real name and feature list. -->
+        <h3>Modular Fly Fishing Kit</h3>
+        <p>A fly fishing kit for Unity built from independent pieces. Take the whole thing, or pull out only the parts your game needs.</p>
+        <!--
+          When the Asset Store page is live, replace the <span> below with:
+          <a class="button" href="https://assetstore.unity.com/packages/...">Get it on the Unity Asset Store</a>
+        -->
+        <span class="button button-soon">Coming soon to the Unity Asset Store</span>
+      </div>
+    </article>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Questions, support, or just want to say hi? Email us.</p>
+    <!-- PLACEHOLDER: replace both occurrences with the real studio email once it exists. -->
+    <p><a class="email" href="mailto:hello@lilbrogames.com">hello@lilbrogames.com</a></p>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year">2026</span> Lil Bro Games</p>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
