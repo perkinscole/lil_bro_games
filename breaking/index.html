@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breaking: World War III | Lil Bro Games</title>
+<meta name="description" content="Fight your friends for the world. One big screen, everyone commands from a phone.">
+<meta property="og:title" content="Breaking: World War III">
+<meta property="og:description" content="Fight your friends for the world. One big screen, everyone commands from a phone.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lilbrogames.com/breaking/">
+<meta property="og:image" content="https://lilbrogames.com/assets/games/breaking-1.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3ead6">
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="preload" href="../assets/fonts/londrina-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<!-- Filters that make straight lines look hand-inked. Two versions so lines can "boil". -->
+<svg class="defs" width="0" height="0" aria-hidden="true">
+  <filter id="ink-a" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="5"/>
+  </filter>
+  <filter id="ink-b" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="11" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="5"/>
+  </filter>
+</svg>
+
+<nav class="topbar" aria-label="Site">
+  <a class="home" href="../"><img src="../assets/favicon.png" width="40" height="40" alt="">Lil Bro Games</a>
+  <a href="../#games">All games</a>
+</nav>
+
+<main>
+  <header class="section game-hero">
+    <div>
+      <p class="stamp">Party strategy &middot; Big screen plus phones</p>
+      <h1>Breaking: World War III</h1>
+      <p class="lede">Fight your friends for the world. The big screen shows the map, the battles and a news channel covering the whole mess. Everyone commands from their phone.</p>
+      <a class="button" href="https://battlefield-l3gu.onrender.com/">Play it now</a>
+    </div>
+    <div class="shot"><img src="../assets/games/breaking-1.webp" width="1200" height="630" alt="Breaking: World War III key art: a missile trail and an orange explosion behind a city at night."></div>
+  </header>
+
+  <section class="section notes" aria-label="What is in it">
+    <div class="note n1"><h3>Pick a fight</h3><p>Choose where to invade on a world map, in secret, at the same time as everyone else.</p></div>
+    <div class="note n2"><h3>Command it live</h3><p>Draw battle lines, lay smoke, call artillery and charge trenches from your phone.</p></div>
+    <div class="note n3"><h3>Lie about it</h3><p>Message leaders in private, post to the whole world, or plant a story and hope nobody checks.</p></div>
+  </section>
+
+  <section class="section shots" aria-label="Screenshots">
+    <img src="../assets/games/breaking-2.webp" width="1280" height="720" alt="The lobby on the big screen, with a join code beside a map of the world." loading="lazy">
+  </section>
+
+  <section class="section fine">
+    <p>Short of players? Add computer ones. Nothing to install. The first visit can take a minute while the server wakes up.</p>
+    <h2>Other games</h2>
+    <ul class="others">
+      <li><a href="../fly-fishing-together/">Fly Fishing Together</a></li>
+      <li><a href="../everyone-golfs/">Everyone Golfs</a></li>
+      <li><a href="../rat-kingdom/">Rat Kingdom</a></li>
+      <li><a href="../party-game/">Party Game</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year">2026</span> Lil Bro Games. <a href="mailto:support@lilbrogames.com">support@lilbrogames.com</a></p>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
