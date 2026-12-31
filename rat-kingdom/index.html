@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rat Kingdom | Lil Bro Games</title>
+<meta name="description" content="A plague of rats. A shortage of mops. Up to four knights to sort it out.">
+<meta property="og:title" content="Rat Kingdom">
+<meta property="og:description" content="A plague of rats. A shortage of mops. Up to four knights to sort it out.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lilbrogames.com/rat-kingdom/">
+<meta property="og:image" content="https://lilbrogames.com/assets/games/rat-1.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3ead6">
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="preload" href="../assets/fonts/londrina-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<!-- Filters that make straight lines look hand-inked. Two versions so lines can "boil". -->
+<svg class="defs" width="0" height="0" aria-hidden="true">
+  <filter id="ink-a" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="5"/>
+  </filter>
+  <filter id="ink-b" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="11" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="5"/>
+  </filter>
+</svg>
+
+<nav class="topbar" aria-label="Site">
+  <a class="home" href="../"><img src="../assets/favicon.png" width="40" height="40" alt="">Lil Bro Games</a>
+  <a href="../#games">All games</a>
+</nav>
+
+<main>
+  <header class="section game-hero">
+    <div>
+      <p class="stamp">Co-op brawler &middot; 1 to 4 players</p>
+      <h1>Rat Kingdom</h1>
+      <p class="lede">A plague of rats. A shortage of mops. Fight through the outskirts, the city and the castle to King Gnawbert the Last, or hold the town square against endless waves.</p>
+      <a class="button" href="https://rat-kingdom.onrender.com/">Play it now</a>
+    </div>
+    <div class="shot"><img src="../assets/games/rat-1.webp" width="1280" height="720" alt="The Rat Kingdom title screen: a dark castle with red windows over a timbered town under a full moon."></div>
+  </header>
+
+  <section class="section notes" aria-label="What is in it">
+    <div class="note n1"><h3>Story</h3><p>Four chapters. Save the turnip farmers, push a cart of cheese and gunpowder, stop the Queen Mother laying eggs.</p></div>
+    <div class="note n2"><h3>Horde</h3><p>Endless waves in the town square. See how long you last.</p></div>
+    <div class="note n3"><h3>Combinations</h3><p>Kick a rat to a friend and have them hit it. That one is called Rat Tennis.</p></div>
+  </section>
+
+  <section class="section shots" aria-label="Screenshots">
+    <img src="../assets/games/rat-2.webp" width="960" height="540" alt="Four knights in a cobbled square beside a fountain." loading="lazy">
+    <img src="../assets/games/rat-3.webp" width="967" height="544" alt="A still from the opening film: a huge armored rat stands among smaller rats in a burning town." loading="lazy">
+  </section>
+
+  <section class="section fine">
+    <p>Bloody, and not for small children. Use a keyboard, a controller or your phone. The host needs a reasonable computer. The first visit can take a minute while the server wakes up.</p>
+    <h2>Other games</h2>
+    <ul class="others">
+      <li><a href="../fly-fishing-together/">Fly Fishing Together</a></li>
+      <li><a href="../everyone-golfs/">Everyone Golfs</a></li>
+      <li><a href="../breaking/">Breaking: World War III</a></li>
+      <li><a href="../party-game/">Party Game</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year">2026</span> Lil Bro Games. <a href="mailto:support@lilbrogames.com">support@lilbrogames.com</a></p>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

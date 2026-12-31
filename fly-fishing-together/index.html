@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fly Fishing Together | Lil Bro Games</title>
+<meta name="description" content="One river, up to four friends, and your phone is the rod.">
+<meta property="og:title" content="Fly Fishing Together">
+<meta property="og:description" content="One river, up to four friends, and your phone is the rod.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lilbrogames.com/fly-fishing-together/">
+<meta property="og:image" content="https://lilbrogames.com/assets/games/fishing-1.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3ead6">
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="preload" href="../assets/fonts/londrina-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<!-- Filters that make straight lines look hand-inked. Two versions so lines can "boil". -->
+<svg class="defs" width="0" height="0" aria-hidden="true">
+  <filter id="ink-a" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="5"/>
+  </filter>
+  <filter id="ink-b" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="11" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="5"/>
+  </filter>
+</svg>
+
+<nav class="topbar" aria-label="Site">
+  <a class="home" href="../"><img src="../assets/favicon.png" width="40" height="40" alt="">Lil Bro Games</a>
+  <a href="../#games">All games</a>
+</nav>
+
+<main>
+  <header class="section game-hero">
+    <div>
+      <p class="stamp">Online co-op &middot; 1 to 4 players</p>
+      <h1>Fly Fishing Together</h1>
+      <p class="lede">Walk a river valley with up to three friends and fish it. Your phone is the rod: swing it to cast, lift it to strike, spin the wheel to reel.</p>
+      <a class="button" href="https://web-production-b73c3f2d.up.railway.app/">Play it now</a>
+    </div>
+    <div class="shot"><img src="../assets/games/fishing-1.webp" width="1280" height="720" alt="An angler in a red hat false casting over a blue river, with pine woods and mountains behind."></div>
+  </header>
+
+  <section class="section notes" aria-label="What is in it">
+    <div class="note n1"><h3>Start a trip</h3><p>Open the game on a computer. You get a four-letter trip code and an invite link to send around.</p></div>
+    <div class="note n2"><h3>Pick up the rod</h3><p>Point your phone’s camera at the code on your screen. No phone? The keyboard works too.</p></div>
+    <div class="note n3"><h3>Mind the trout</h3><p>They hide behind rocks and down in pools, and they bolt if you run at them.</p></div>
+  </section>
+
+  <section class="section shots" aria-label="Screenshots">
+    <img src="../assets/games/fishing-2.webp" width="1280" height="720" alt="The angler on the bank, with trout showing as dark shapes in the river." loading="lazy">
+    <img src="../assets/games/fishing-3.webp" width="1280" height="720" alt="The start screen, with a button to start a trip and a box for a friend’s trip code." loading="lazy">
+  </section>
+
+  <section class="section fine">
+    <p>One TV works too: everyone scans the same screen and it splits. Nothing to install.</p>
+    <h2>Other games</h2>
+    <ul class="others">
+      <li><a href="../everyone-golfs/">Everyone Golfs</a></li>
+      <li><a href="../rat-kingdom/">Rat Kingdom</a></li>
+      <li><a href="../breaking/">Breaking: World War III</a></li>
+      <li><a href="../party-game/">Party Game</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year">2026</span> Lil Bro Games. <a href="mailto:support@lilbrogames.com">support@lilbrogames.com</a></p>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
